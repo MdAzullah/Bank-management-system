@@ -1,0 +1,11 @@
+# Executables
+*.exe
+
+# VS Code settings
+.vscode/
+
+# Temp files
+tempCodeRunnerFile.cpp
+
+# Text files (optional)
+*.txt
